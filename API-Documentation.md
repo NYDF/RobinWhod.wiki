@@ -1,44 +1,48 @@
 ## USER AUTHENTICATION
-### POST/user/new
+### POST '/user/new'
+
 * Add new user(signup)
-### POST/session/new
+### POST '/session/new'
 
-## MESSAGES, DMs (CR)
-### GET '/channels/<int:channel_id>'
-* Loads all messages for a given channel
-### POST'/channels/<int:channel_id>'
-* Adds a message to a given channel
-### POST '/dms/<int:server_id>'
-*Adds a DM to a DM server
-### GET '/dms/<int:channel_id>'
-* Loads all messages for a given DM Server
+* Log In a User(login)
+### POST '/api/session'
 
-## SERVERS(CURD)
-### GET'servers/<int:server_id>'
-* Return a specific server
-### GET 'servers/regular'
-*returns all regular (non-DM) servers
-### GET 'servers/DM'
-*returns all DM servers
-### POST/Servers/new
-* Create new server
-### PUT/Servers/:id
-* update Server info
-### DELETE/Servers/:id
-* Delete a specific server
 
-## CHANNELS(CURD)
-### GET/:channelId
-* loads a given channel's info
-### POST/:ServerId/new
-* Create a new channel on a server
-### PUT/:ServerId/ChannelId
-* Update a specific channel's information
-### DELETE/:serverId/ChannelId
-* Delete a server from a channel
+## PORTFOLIO/ASSET(CURD)
+### GET'/api/portfolio'
+* Return all of the assets owned in the current_user's portfolio.
 
-## Web routes:
-### landing page: '/'
-### directs you to login or sign up
-### Get channel from public server: 'channels/:serverId/:channelId'
-### all servers auto direct you to the first channel
+### POST '/api/portfolio/buy/asset_id'
+* buy new asset for the current user.
+
+### PUT '/api/portfolio/buyorsell/asset_id'
+* update asset amount for the current user.
+
+### DELETE '/api/portfolio'
+* Delete an asset from current user's portfolio. 
+
+
+## WATCHLIST(CURD)
+### GET '/api/watchlist'
+* Return all watchlists created by the user
+
+### POST '/api/watchlist'
+* Create a new watchlists for current user
+
+### PUT '/api/watchlist/watchlist_id'
+* Update a specific watchlist's asset
+
+### DELETE '/api/watchlist/watchlist_id'
+* Delete a watchlist for the current user
+
+## STOCKS (CR)
+### GET '/api/stocks/all'
+* Loads all stocks 
+
+### GET '/api/stocks/stock_id'
+* Load one stock information
+
+
+## Transactions:
+### GET '/api/transactions'
+* Loads all transactions of the current user
