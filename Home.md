@@ -13,5 +13,7 @@ Details on the app features.
 ## [Redux Store Shape](https://github.com/NYDF/RobinWhod/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
+## [Wireframes](https://github.com/NYDF/RobinWhod/wiki/Wireframes)
+
 ## [User Stories](https://github.com/NYDF/RobinWhod/wiki/User-Stories)
 User story described features for Robinwhod, from the perspective of an end user.
