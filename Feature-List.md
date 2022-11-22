@@ -19,6 +19,8 @@
 * Logged in users can edit their watchlist.
 * Logged in users can delete an watchlist.
 
+## Future Features
+
 ## 4. Transaction(CRD)
 * Logged in users can read all his transactions.
 * Logged in users can create new transactions.
