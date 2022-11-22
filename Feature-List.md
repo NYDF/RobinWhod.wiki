@@ -1,3 +1,4 @@
+##MVP (Minimum Viable Product)
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
@@ -6,13 +7,13 @@
 * Logged in users are directed to their portfolio page.
 * Logged out users are directed to a home page and need to login or signup.
 
-## 2. Portfolio
+## 2. Portfolio(CRUD)
 * Logged in users can have one portfolio.
 * Logged in users can buy new asset to their porfolio.
 * Logged in users can but more asset or sell some of the asset to edit the portfolio.
 * Logged in users can sell all one asset to delete that asset from portfolio.
 
-## 3. Watchlists
+## 3. Watchlists(CRUD)
 * Logged in users can have many watchlist.
 * Logged in users can create new watchlist.
 * Logged in users can edit their watchlist.
