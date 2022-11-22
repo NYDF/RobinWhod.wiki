@@ -1,7 +1,20 @@
-###  RobinWhod, a RobinHood clone.
+
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use demo logins to chat with each other.
-* Users can't use certain features without logging in (like buy/sell stocks, create/edit watchlist).
-* Logged in users are directed to their profolio page.
+* Users can use demo login to browse the website.
+* Users can't use certain features without logging in (like create a watchlist, buy or sell assets).
+* Logged in users are directed to their portfolio page.
 * Logged out users are directed to a home page and need to login or signup.
+
+## 2. Portfolio
+* Logged in users can have one portfolio.
+* Logged in users can buy new asset to their porfolio.
+* Logged in users can but more asset or sell some of the asset to edit the portfolio.
+* Logged in users can sell all one asset to delete that asset from portfolio.
+
+## 3. Watchlists
+* Logged in users can have many watchlist.
+* Logged in users can create new watchlist.
+* Logged in users can edit their watchlist.
+* Logged in users can delete an watchlist.
+
