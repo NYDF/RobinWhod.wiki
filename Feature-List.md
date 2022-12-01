@@ -21,12 +21,14 @@
 
 ## Future Features
 
-## 4. Transaction(CRD)
+## 4. Stocks in Watchlist(CRD)
+* Logged in users can read different market section.
+* Logged in users can create and join new market section he is interested.
+* Logged in users can delete an market section.
+
+## 5. Transaction(CRD)
 * Logged in users can read all his transactions.
 * Logged in users can create new transactions.
 * Logged in users can delete an transactions.
 
-## 5. Market/Stocks(CRD)
-* Logged in users can read different market section.
-* Logged in users can create and join new market section he is interested.
-* Logged in users can delete an market section.
+
